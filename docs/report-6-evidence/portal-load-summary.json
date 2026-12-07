@@ -1,0 +1,205 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "jpeg_bytes": 5429,
+  "server": "Threaded Werkzeug over localhost",
+  "seeded_events_per_tier": 50,
+  "tiers": [
+    {
+      "clients": 1,
+      "requests_per_second": 57.44,
+      "uploaded_rows": 40,
+      "successful_uploads": 40,
+      "endpoints": [
+        {
+          "endpoint": "all",
+          "requests": 200,
+          "failures": 0,
+          "mean_ms": 17.41,
+          "p95_ms": 35.53,
+          "statuses": {
+            "200": 160,
+            "201": 40
+          }
+        },
+        {
+          "endpoint": "/",
+          "requests": 100,
+          "failures": 0,
+          "mean_ms": 15.31,
+          "p95_ms": 28.06,
+          "statuses": {
+            "200": 100
+          }
+        },
+        {
+          "endpoint": "/stats",
+          "requests": 60,
+          "failures": 0,
+          "mean_ms": 12.91,
+          "p95_ms": 27.91,
+          "statuses": {
+            "200": 60
+          }
+        },
+        {
+          "endpoint": "/api/v1/violations",
+          "requests": 40,
+          "failures": 0,
+          "mean_ms": 29.4,
+          "p95_ms": 48.56,
+          "statuses": {
+            "201": 40
+          }
+        }
+      ]
+    },
+    {
+      "clients": 5,
+      "requests_per_second": 158.64,
+      "uploaded_rows": 40,
+      "successful_uploads": 40,
+      "endpoints": [
+        {
+          "endpoint": "all",
+          "requests": 200,
+          "failures": 0,
+          "mean_ms": 26.05,
+          "p95_ms": 51.9,
+          "statuses": {
+            "200": 160,
+            "201": 40
+          }
+        },
+        {
+          "endpoint": "/",
+          "requests": 100,
+          "failures": 0,
+          "mean_ms": 28.24,
+          "p95_ms": 56.18,
+          "statuses": {
+            "200": 100
+          }
+        },
+        {
+          "endpoint": "/stats",
+          "requests": 60,
+          "failures": 0,
+          "mean_ms": 18.26,
+          "p95_ms": 41.83,
+          "statuses": {
+            "200": 60
+          }
+        },
+        {
+          "endpoint": "/api/v1/violations",
+          "requests": 40,
+          "failures": 0,
+          "mean_ms": 32.26,
+          "p95_ms": 49.29,
+          "statuses": {
+            "201": 40
+          }
+        }
+      ]
+    },
+    {
+      "clients": 10,
+      "requests_per_second": 172.58,
+      "uploaded_rows": 40,
+      "successful_uploads": 40,
+      "endpoints": [
+        {
+          "endpoint": "all",
+          "requests": 200,
+          "failures": 0,
+          "mean_ms": 46.84,
+          "p95_ms": 99.32,
+          "statuses": {
+            "200": 160,
+            "201": 40
+          }
+        },
+        {
+          "endpoint": "/",
+          "requests": 100,
+          "failures": 0,
+          "mean_ms": 56.65,
+          "p95_ms": 118.94,
+          "statuses": {
+            "200": 100
+          }
+        },
+        {
+          "endpoint": "/stats",
+          "requests": 60,
+          "failures": 0,
+          "mean_ms": 30.85,
+          "p95_ms": 51.53,
+          "statuses": {
+            "200": 60
+          }
+        },
+        {
+          "endpoint": "/api/v1/violations",
+          "requests": 40,
+          "failures": 0,
+          "mean_ms": 46.29,
+          "p95_ms": 69.85,
+          "statuses": {
+            "201": 40
+          }
+        }
+      ]
+    },
+    {
+      "clients": 20,
+      "requests_per_second": 173.82,
+      "uploaded_rows": 40,
+      "successful_uploads": 40,
+      "endpoints": [
+        {
+          "endpoint": "all",
+          "requests": 200,
+          "failures": 0,
+          "mean_ms": 84.62,
+          "p95_ms": 253.21,
+          "statuses": {
+            "200": 160,
+            "201": 40
+          }
+        },
+        {
+          "endpoint": "/",
+          "requests": 100,
+          "failures": 0,
+          "mean_ms": 109.67,
+          "p95_ms": 330.52,
+          "statuses": {
+            "200": 100
+          }
+        },
+        {
+          "endpoint": "/stats",
+          "requests": 60,
+          "failures": 0,
+          "mean_ms": 51.79,
+          "p95_ms": 79.66,
+          "statuses": {
+            "200": 60
+          }
+        },
+        {
+          "endpoint": "/api/v1/violations",
+          "requests": 40,
+          "failures": 0,
+          "mean_ms": 71.24,
+          "p95_ms": 106.88,
+          "statuses": {
+            "201": 40
+          }
+        }
+      ]
+    }
+  ]
+}
