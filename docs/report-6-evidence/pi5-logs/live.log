@@ -1,0 +1,185 @@
+# 2026-12-06T23:15:24-05:00  commit 876b8773693c8c11ab7f4831f9a7ee4df72c5461
+# before: temp=66.4'C throttled=0xf0000
+==================================================================
+  PPE compliance patrol
+==================================================================
+  robot        freenove-01  zone=workshop
+  required PPE ['helmet', 'safety-vest']
+  confirm      5/10 frames (absence 8/10)
+  portal       [portal-url]
+  snapshots    ~/SafetyRobot-safetyvision/Code/Server/snapshots
+  UPLOADS OFF  snapshots stay on disk
+
+[preflight] NOTE: numpy 2.2.4 is installed. Bookworm's picamera2 stack is built against numpy 1.x; if camera capture fails with ABI errors, that is why.
+[preflight] NOTE: portal.api_key is still [redacted placeholder]. Set it in ppe_config.local.json or via env:PPE_TOKEN.
+[patrol] --no-motors: wheels disabled, sensors live
+[0:03:59.800868521] [2947]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20260817
+[0:03:59.809258308] [2965]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+[0:03:59.816878765] [2965]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx519.json
+[0:03:59.821987113] [2965]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx519@1a' for pipeline handler rpi/pisp
+[0:03:59.822006557] [2965]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx519@1a to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_D0
+[0:03:59.824269619] [2965]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+[0:03:59.824290915] [2965]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+[0:03:59.824894545] [2947]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x480-XBGR8888/SMPTE170M/Rec709/None/Full (1) 1280x720-BGGR_PISP_COMP1/RAW
+[0:03:59.824999301] [2965]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx519@1a - Selected sensor format: 1280x720-SBGGR10_1X10/RAW - Selected CFE format: 1280x720-PC1B/RAW
+[camera] picamera2 started at 640x480
+[mjpeg] live view on http://0.0.0.0:8080/stream.mjpg
+[detector] SafetyVision nano: explicit PPE class adapter active
+[vision] detector ppe_safetyvision_nano_640.onnx input (640, 640), requiring ['helmet', 'safety-vest']
+      STOPPED       pan= 90 sonic=  300   361ms people=0 no tracks
+[drive] patrol started
+
+[main] patrol running. Ctrl-C to stop.
+[main] live view: http://<this-host>:8080/
+
+      STOPPED       pan= 90 sonic=   62   364ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   376ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   361ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   373ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   369ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   371ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   380ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   368ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   368ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   366ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   358ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   363ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   363ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   71   377ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   362ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   368ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   389ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   369ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   367ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   371ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   384ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   377ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   378ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   392ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   404ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   427ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   405ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   396ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   392ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   439ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   418ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   379ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   423ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   430ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   65   432ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   65   434ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   408ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   407ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   426ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   416ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   410ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   66   418ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   411ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   420ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   415ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   441ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   64   440ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   414ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   511ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   64   426ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   424ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   426ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   458ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   450ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   407ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   64   451ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   69   445ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   436ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   396ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   457ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   419ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   446ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   440ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   436ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   432ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   426ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   449ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   69   419ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   441ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   449ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   422ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   436ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   416ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   450ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   426ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   546ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   443ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   439ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   409ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   65   395ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   441ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   432ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   450ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   423ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   457ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   434ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   66   428ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   480ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   66   417ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   441ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   66   420ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   66   429ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   66   442ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   426ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   457ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   420ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   447ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   450ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   419ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   413ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   445ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   447ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   451ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   446ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   423ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   448ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   437ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   443ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   66   453ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   416ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   66   458ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   411ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   447ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   417ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   421ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   450ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   459ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   458ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   437ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   436ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   432ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   467ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   424ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   457ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   450ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   469ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   67   435ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   432ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   448ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   63   423ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   65   449ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   68   436ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   70   447ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   66   444ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   65   445ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   62   432ms people=0 no tracks
+      STOPPED       pan= 90 sonic=   65   439ms people=0 no tracks
+
+[main] shutting down (--duration 60s reached)
+[drive] stopped in state WANDER
+      STOPPED       pan= 90 sonic=   68   465ms people=0 no tracks
+[vision] stopped
+
+==================================================================
+  ran for            61s
+  frames processed   139 (0 counted toward confirmation)
+  violations found   0
+  queue             pending=0 sent=0 failed=0
+==================================================================
+# exit 0
+# after: temp=80.1'C throttled=0xf0000

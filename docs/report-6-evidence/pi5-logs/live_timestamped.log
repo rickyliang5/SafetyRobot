@@ -1,0 +1,184 @@
+# 2026-12-06T23:16:45-05:00  commit 876b8773693c8c11ab7f4831f9a7ee4df72c5461  (each line prefixed with wall-clock epoch seconds at receipt)
+# before: temp=64.2'C throttled=0xf0000
+1796617006.005354979 ==================================================================
+1796617006.006296978   PPE compliance patrol
+1796617006.007190957 ==================================================================
+1796617006.008096677   robot        freenove-01  zone=workshop
+1796617006.009001824   required PPE ['helmet', 'safety-vest']
+1796617006.009910840   confirm      5/10 frames (absence 8/10)
+1796617006.010779894   portal       [portal-url]
+1796617006.011639596   snapshots    ~/SafetyRobot-safetyvision/Code/Server/snapshots
+1796617006.012630557   UPLOADS OFF  snapshots stay on disk
+1796617006.013457148 
+1796617006.097370878 [preflight] NOTE: numpy 2.2.4 is installed. Bookworm's picamera2 stack is built against numpy 1.x; if camera capture fails with ABI errors, that is why.
+1796617006.098344357 [preflight] NOTE: portal.api_key is still [redacted placeholder]. Set it in ppe_config.local.json or via env:PPE_TOKEN.
+1796617006.294054110 [patrol] --no-motors: wheels disabled, sensors live
+1796617006.294946108 [0:05:20.851517375] [3505]  INFO Camera camera_manager.cpp:340 libcamera v0.7.2+rpt20260817
+1796617006.302804888 [0:05:20.860139320] [3530]  INFO RPI pisp.cpp:725 libpisp version v1.7.0 07-08-2026 (09:22:13)
+1796617006.310721427 [0:05:20.867920118] [3530]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/imx519.json
+1796617006.315988175 [0:05:20.873139126] [3530]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx519@1a' for pipeline handler rpi/pisp
+1796617006.316924432 [0:05:20.873158422] [3530]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx519@1a to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_D0
+1796617006.318721891 [0:05:20.876057879] [3530]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc30
+1796617006.319788445 [0:05:20.876081601] [3530]  WARN V4L2 v4l2_pixelformat.cpp:346 Unsupported V4L2 pixel format Nc12
+1796617006.321341386 [0:05:20.876810211] [3505]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x480-XBGR8888/SMPTE170M/Rec709/None/Full (1) 1280x720-BGGR_PISP_COMP1/RAW
+1796617006.322264958 [0:05:20.876931007] [3530]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx519@1a - Selected sensor format: 1280x720-SBGGR10_1X10/RAW - Selected CFE format: 1280x720-PC1B/RAW
+1796617006.838332052 [camera] picamera2 started at 640x480
+1796617006.840377363 [mjpeg] live view on http://0.0.0.0:8080/stream.mjpg
+1796617007.595748598 [detector] SafetyVision nano: explicit PPE class adapter active
+1796617008.348826452 [vision] detector ppe_safetyvision_nano_640.onnx input (640, 640), requiring ['helmet', 'safety-vest']
+1796617008.725261966       STOPPED       pan= 90 sonic=  300   374ms people=0 no tracks
+1796617008.764023550 [drive] patrol started
+1796617008.766027637 
+1796617008.770085664 [main] patrol running. Ctrl-C to stop.
+1796617008.772101010 [main] live view: http://<this-host>:8080/
+1796617008.774172931 
+1796617009.100654331       STOPPED       pan= 90 sonic=   67   373ms people=0 no tracks
+1796617009.472055508       STOPPED       pan= 90 sonic=   67   366ms people=0 no tracks
+1796617009.885231547       STOPPED       pan= 90 sonic=   67   413ms people=0 no tracks
+1796617010.277583154       STOPPED       pan= 90 sonic=   67   393ms people=0 no tracks
+1796617010.654731964       STOPPED       pan= 90 sonic=   67   375ms people=0 no tracks
+1796617011.037628618       STOPPED       pan= 90 sonic=   67   381ms people=0 no tracks
+1796617011.401547253       STOPPED       pan= 90 sonic=   65   361ms people=0 no tracks
+1796617011.766021941       STOPPED       pan= 90 sonic=   65   364ms people=0 no tracks
+1796617012.141840486       STOPPED       pan= 90 sonic=   68   375ms people=0 no tracks
+1796617012.508688710       STOPPED       pan= 90 sonic=   68   362ms people=0 no tracks
+1796617012.878498034       STOPPED       pan= 90 sonic=   68   368ms people=0 no tracks
+1796617013.240589813       STOPPED       pan= 90 sonic=   62   360ms people=0 no tracks
+1796617013.603337986       STOPPED       pan= 90 sonic=   62   361ms people=0 no tracks
+1796617013.963461355       STOPPED       pan= 90 sonic=   64   357ms people=0 no tracks
+1796617014.332124246       STOPPED       pan= 90 sonic=   63   368ms people=0 no tracks
+1796617014.698416934       STOPPED       pan= 90 sonic=   63   366ms people=0 no tracks
+1796617015.067270227       STOPPED       pan= 90 sonic=   71   366ms people=0 no tracks
+1796617015.437970943       STOPPED       pan= 90 sonic=   68   369ms people=0 no tracks
+1796617015.806083763       STOPPED       pan= 90 sonic=   67   367ms people=0 no tracks
+1796617016.195570894       STOPPED       pan= 90 sonic=   67   388ms people=0 no tracks
+1796617016.578183568       STOPPED       pan= 90 sonic=   67   377ms people=0 no tracks
+1796617016.954972842       STOPPED       pan= 90 sonic=   68   379ms people=0 no tracks
+1796617017.338100367       STOPPED       pan= 90 sonic=   68   381ms people=0 no tracks
+1796617017.724877345       STOPPED       pan= 90 sonic=   67   385ms people=0 no tracks
+1796617018.110967434       STOPPED       pan= 90 sonic=   67   384ms people=0 no tracks
+1796617018.489682351       STOPPED       pan= 90 sonic=   66   378ms people=0 no tracks
+1796617018.872442933       STOPPED       pan= 90 sonic=   67   378ms people=0 no tracks
+1796617019.259900439       STOPPED       pan= 90 sonic=   67   388ms people=0 no tracks
+1796617019.670337503       STOPPED       pan= 90 sonic=   62   404ms people=0 no tracks
+1796617020.067553417       STOPPED       pan= 90 sonic=   62   399ms people=0 no tracks
+1796617020.456784454       STOPPED       pan= 90 sonic=   62   389ms people=0 no tracks
+1796617020.876543697       STOPPED       pan= 90 sonic=   62   417ms people=0 no tracks
+1796617021.306718769       STOPPED       pan= 90 sonic=   62   420ms people=0 no tracks
+1796617021.719908130       STOPPED       pan= 90 sonic=   62   420ms people=0 no tracks
+1796617022.109853766       STOPPED       pan= 90 sonic=   66   385ms people=0 no tracks
+1796617022.505031573       STOPPED       pan= 90 sonic=   62   397ms people=0 no tracks
+1796617022.957250831       STOPPED       pan= 90 sonic=   62   449ms people=0 no tracks
+1796617023.356118456       STOPPED       pan= 90 sonic=   62   396ms people=0 no tracks
+1796617023.787198343       STOPPED       pan= 90 sonic=   68   432ms people=0 no tracks
+1796617024.241057753       STOPPED       pan= 90 sonic=   68   451ms people=0 no tracks
+1796617024.637280714       STOPPED       pan= 90 sonic=   68   395ms people=0 no tracks
+1796617025.078386553       STOPPED       pan= 90 sonic=   71   439ms people=0 no tracks
+1796617025.502484095       STOPPED       pan= 90 sonic=   71   420ms people=0 no tracks
+1796617025.941353304       STOPPED       pan= 90 sonic=   68   437ms people=0 no tracks
+1796617026.387332192       STOPPED       pan= 90 sonic=   68   443ms people=0 no tracks
+1796617026.806373724       STOPPED       pan= 90 sonic=   68   419ms people=0 no tracks
+1796617027.229179654       STOPPED       pan= 90 sonic=   68   420ms people=0 no tracks
+1796617027.648624513       STOPPED       pan= 90 sonic=   68   415ms people=0 no tracks
+1796617028.092061771       STOPPED       pan= 90 sonic=   68   445ms people=0 no tracks
+1796617028.532222856       STOPPED       pan= 90 sonic=   68   436ms people=0 no tracks
+1796617028.962594193       STOPPED       pan= 90 sonic=   71   425ms people=0 no tracks
+1796617029.390570978       STOPPED       pan= 90 sonic=   70   423ms people=0 no tracks
+1796617029.795060013       STOPPED       pan= 90 sonic=   70   406ms people=0 no tracks
+1796617030.234586391       STOPPED       pan= 90 sonic=   67   436ms people=0 no tracks
+1796617030.650465568       STOPPED       pan= 90 sonic=   67   416ms people=0 no tracks
+1796617031.109054178       STOPPED       pan= 90 sonic=   67   456ms people=0 no tracks
+1796617031.529056809       STOPPED       pan= 90 sonic=   67   418ms people=0 no tracks
+1796617031.982599098       STOPPED       pan= 90 sonic=   67   451ms people=0 no tracks
+1796617032.398252360       STOPPED       pan= 90 sonic=   67   413ms people=0 no tracks
+1796617032.826072174       STOPPED       pan= 90 sonic=   67   424ms people=0 no tracks
+1796617033.263252466       STOPPED       pan= 90 sonic=   67   438ms people=0 no tracks
+1796617033.681750428       STOPPED       pan= 90 sonic=   67   413ms people=0 no tracks
+1796617034.138654256       STOPPED       pan= 90 sonic=   67   454ms people=0 no tracks
+1796617034.597193017       STOPPED       pan= 90 sonic=   67   458ms people=0 no tracks
+1796617035.023581085       STOPPED       pan= 90 sonic=   67   425ms people=0 no tracks
+1796617035.457385619       STOPPED       pan= 90 sonic=   62   431ms people=0 no tracks
+1796617035.892740048       STOPPED       pan= 90 sonic=   62   435ms people=0 no tracks
+1796617036.325270966       STOPPED       pan= 90 sonic=   62   431ms people=0 no tracks
+1796617036.770737649       STOPPED       pan= 90 sonic=   62   442ms people=0 no tracks
+1796617037.230394995       STOPPED       pan= 90 sonic=   62   459ms people=0 no tracks
+1796617037.621636099       STOPPED       pan= 90 sonic=   62   390ms people=0 no tracks
+1796617038.060340815       STOPPED       pan= 90 sonic=   62   437ms people=0 no tracks
+1796617038.472530717       STOPPED       pan= 90 sonic=   62   410ms people=0 no tracks
+1796617038.911574111       STOPPED       pan= 90 sonic=   62   437ms people=0 no tracks
+1796617039.349930291       STOPPED       pan= 90 sonic=   61   436ms people=0 no tracks
+1796617039.772859202       STOPPED       pan= 90 sonic=   62   418ms people=0 no tracks
+1796617040.212065700       STOPPED       pan= 90 sonic=   62   439ms people=0 no tracks
+1796617040.649019275       STOPPED       pan= 90 sonic=   62   437ms people=0 no tracks
+1796617041.103763678       STOPPED       pan= 90 sonic=   62   450ms people=0 no tracks
+1796617041.548153214       STOPPED       pan= 90 sonic=   62   444ms people=0 no tracks
+1796617041.983113705       STOPPED       pan= 90 sonic=   62   430ms people=0 no tracks
+1796617042.410471261       STOPPED       pan= 90 sonic=   62   428ms people=0 no tracks
+1796617042.830865692       STOPPED       pan= 90 sonic=   62   419ms people=0 no tracks
+1796617043.259530029       STOPPED       pan= 90 sonic=   62   427ms people=0 no tracks
+1796617043.707285256       STOPPED       pan= 90 sonic=   62   443ms people=0 no tracks
+1796617044.167065034       STOPPED       pan= 90 sonic=   62   457ms people=0 no tracks
+1796617044.604416963       STOPPED       pan= 90 sonic=   62   435ms people=0 no tracks
+1796617045.061178774       STOPPED       pan= 90 sonic=   62   456ms people=0 no tracks
+1796617045.516627357       STOPPED       pan= 90 sonic=   63   453ms people=0 no tracks
+1796617045.940661426       STOPPED       pan= 90 sonic=   67   421ms people=0 no tracks
+1796617046.390277957       STOPPED       pan= 90 sonic=   67   448ms people=0 no tracks
+1796617046.837277096       STOPPED       pan= 90 sonic=   62   446ms people=0 no tracks
+1796617047.280750548       STOPPED       pan= 90 sonic=   61   440ms people=0 no tracks
+1796617047.703793363       STOPPED       pan= 90 sonic=   61   422ms people=0 no tracks
+1796617048.174013283       STOPPED       pan= 90 sonic=   61   469ms people=0 no tracks
+1796617048.605714029       STOPPED       pan= 90 sonic=   62   431ms people=0 no tracks
+1796617049.051178132       STOPPED       pan= 90 sonic=   62   438ms people=0 no tracks
+1796617049.480891842       STOPPED       pan= 90 sonic=   62   429ms people=0 no tracks
+1796617049.918336881       STOPPED       pan= 90 sonic=   67   435ms people=0 no tracks
+1796617050.373346380       STOPPED       pan= 90 sonic=   67   453ms people=0 no tracks
+1796617050.817661829       STOPPED       pan= 90 sonic=   67   442ms people=0 no tracks
+1796617051.259589623       STOPPED       pan= 90 sonic=   67   440ms people=0 no tracks
+1796617051.671162429       STOPPED       pan= 90 sonic=   62   409ms people=0 no tracks
+1796617052.121982591       STOPPED       pan= 90 sonic=   63   448ms people=0 no tracks
+1796617052.540227906       STOPPED       pan= 90 sonic=   67   419ms people=0 no tracks
+1796617052.983215646       STOPPED       pan= 90 sonic=   67   440ms people=0 no tracks
+1796617053.410082598       STOPPED       pan= 90 sonic=   67   422ms people=0 no tracks
+1796617053.858582132       STOPPED       pan= 90 sonic=   67   445ms people=0 no tracks
+1796617054.295223665       STOPPED       pan= 90 sonic=   67   437ms people=0 no tracks
+1796617054.729494427       STOPPED       pan= 90 sonic=   67   432ms people=0 no tracks
+1796617055.184992495       STOPPED       pan= 90 sonic=   62   452ms people=0 no tracks
+1796617055.643113762       STOPPED       pan= 90 sonic=   62   458ms people=0 no tracks
+1796617056.099478092       STOPPED       pan= 90 sonic=   62   454ms people=0 no tracks
+1796617056.516928343       STOPPED       pan= 90 sonic=   62   415ms people=0 no tracks
+1796617056.974082530       STOPPED       pan= 90 sonic=   62   447ms people=0 no tracks
+1796617057.496147669       STOPPED       pan= 90 sonic=   62   529ms people=0 no tracks
+1796617057.948787500       STOPPED       pan= 90 sonic=   67   450ms people=0 no tracks
+1796617058.390786462       STOPPED       pan= 90 sonic=   62   439ms people=0 no tracks
+1796617058.840130593       STOPPED       pan= 90 sonic=   62   449ms people=0 no tracks
+1796617059.288064043       STOPPED       pan= 90 sonic=   62   445ms people=0 no tracks
+1796617059.730027708       STOPPED       pan= 90 sonic=   67   441ms people=0 no tracks
+1796617060.159378387       STOPPED       pan= 90 sonic=   63   427ms people=0 no tracks
+1796617060.634027778       STOPPED       pan= 90 sonic=   66   473ms people=0 no tracks
+1796617061.079750195       STOPPED       pan= 90 sonic=   67   443ms people=0 no tracks
+1796617061.528202707       STOPPED       pan= 90 sonic=   67   448ms people=0 no tracks
+1796617061.961140898       STOPPED       pan= 90 sonic=   67   431ms people=0 no tracks
+1796617062.391589910       STOPPED       pan= 90 sonic=   67   427ms people=0 no tracks
+1796617062.869496771       STOPPED       pan= 90 sonic=   67   476ms people=0 no tracks
+1796617063.326420362       STOPPED       pan= 90 sonic=   67   454ms people=0 no tracks
+1796617063.774358674       STOPPED       pan= 90 sonic=   67   446ms people=0 no tracks
+1796617064.197147595       STOPPED       pan= 90 sonic=   67   420ms people=0 no tracks
+1796617064.642235190       STOPPED       pan= 90 sonic=   68   444ms people=0 no tracks
+1796617065.080348101       STOPPED       pan= 90 sonic=   68   436ms people=0 no tracks
+1796617065.553842497       STOPPED       pan= 90 sonic=   67   472ms people=0 no tracks
+1796617066.003021035       STOPPED       pan= 90 sonic=   67   445ms people=0 no tracks
+1796617066.431408946       STOPPED       pan= 90 sonic=   67   428ms people=0 no tracks
+1796617066.893198528       STOPPED       pan= 90 sonic=   67   458ms people=0 no tracks
+1796617067.316537190 
+1796617067.318453204 [main] shutting down (--duration 60s reached)
+1796617067.320115647 [drive] stopped in state WANDER
+1796617067.348792724       STOPPED       pan= 90 sonic=   67   455ms people=0 no tracks
+1796617067.350116412 [vision] stopped
+1796617068.059505193 
+1796617068.060343479 ==================================================================
+1796617068.061111229   ran for            61s
+1796617068.061846479   frames processed   139 (0 counted toward confirmation)
+1796617068.062582156   violations found   0
+1796617068.063296073   queue             pending=0 sent=0 failed=0
+1796617068.064032897 ==================================================================
+# after: temp=81.8'C throttled=0xf0000

@@ -1,0 +1,17 @@
+# 2026-12-06T23:14:47-05:00  commit 876b8773693c8c11ab7f4831f9a7ee4df72c5461
+# onnxruntime 1.31.0
+# before: temp=76.3'C throttled=0xf0000
+[detector] SafetyVision nano: explicit PPE class adapter active
+model ppe_safetyvision_nano_640.onnx  input (640, 640)
+  model   : ppe_safetyvision_nano_640.onnx
+  imgsz   : (640, 640)
+  runs    : 50
+  p50_ms  : 407.8
+  p90_ms  : 437.4
+  min_ms  : 347.5
+  max_ms  : 445.5
+  mean_ms : 402.1
+  fps_p50 : 2.5
+  measure_temp : temp=84.0'C
+  get_throttled : throttled=0xf0008
+# after: temp=84.5'C throttled=0xf0008
